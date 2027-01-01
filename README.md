@@ -1,6 +1,6 @@
 <div align="center">
  
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:0e75b6&height=200&section=header&text=Liam%20Reeves&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Senior%20Systems%20Engineer&descAlignY=57&descSize=20&animation=fadeIn" alt="Liam Reeves, Senior Systems Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:0e75b6&height=200&section=header&text=Liam%20Reeves&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Senior%20Systems%20Engineer&descAlignY=57&descSize=20&animation=fadeIn" alt="Liam Reeves, Software Engineer" />
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=620&lines=Hello+%F0%9F%91%8B%2C+I+am+Liam+Reeves;Currently+working+on+Comfleete;Learning+CyberSecurity;Ask+me+about+React%2C+DRF+and+Supabase" alt="Typing introduction" />
  
@@ -63,9 +63,7 @@
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Liam-Reeves&theme=tokyonight" alt="Top languages" />
  
 <img width="70%" src="https://streak-stats.demolab.com?user=Liam-Reeves&theme=tokyonight&hide_border=true" alt="GitHub streak" />
- 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Liam-Reeves&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
- 
+  
 </div>
  
 <!-- SNAKE: after adding .github/workflows/snake.yml and running it once, delete this line and the closing line below.

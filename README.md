@@ -1,8 +1,8 @@
 <div align="center">
  
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:0e75b6&height=200&section=header&text=Liam%20Reeves&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Senior%20Systems%20Engineer&descAlignY=57&descSize=20&animation=fadeIn" alt="Liam Reeves, Software Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:0e75b6&height=200&section=header&text=Liam%20Reeves&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer&descAlignY=57&descSize=20&animation=fadeIn" alt="Liam Reeves, Software Engineer" />
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=620&lines=Hello+%F0%9F%91%8B%2C+I+am+Liam+Reeves;Currently+working+on+Comfleete;Learning+CyberSecurity;Ask+me+about+React%2C+DRF+and+Supabase" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=620&lines=Hello+%F0%9F%91%8B%2C+I+am+Liam+Reeves;Currently+working+on+Comfleete;Learning+CyberSecurity;Ask+me+about+React%2C+DRF+and+Payment+Integration" alt="Typing introduction" />
  
 <p>
   <img src="https://komarev.com/ghpvc/?username=Liam-Reeves&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
@@ -17,7 +17,7 @@
  
 - 🔭 I’m currently working on **[Comfleete](https://comfleete.com)**
 - 🌱 I’m currently learning **CyberSecurity**
-- 💬 Ask me about **React, Django REST Framework, Supabase**
+- 💬 Ask me about **React, Django REST Framework, Payment Integration**
 - 📫 Reach me at **[wesleyliam005@gmail.com](mailto:wesleyliam005@gmail.com)**
 - ⚡ Fun fact: **I love watching the One Piece anime**
  

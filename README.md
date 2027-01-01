@@ -65,12 +65,11 @@
 <img width="70%" src="https://streak-stats.demolab.com?user=Liam-Reeves&theme=tokyonight&hide_border=true" alt="GitHub streak" />
   
 </div>
- 
-<!-- SNAKE: after adding .github/workflows/snake.yml and running it once, delete this line and the closing line below.
+
 <div align="center">
 <img width="100%" src="https://raw.githubusercontent.com/Liam-Reeves/Liam-Reeves/output/snake.svg" alt="Snake eating my contributions" />
 </div>
--->
+
  
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:203a43,100:0f2027&height=120&section=footer" alt="" />
  
